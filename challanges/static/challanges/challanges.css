@@ -1,0 +1,36 @@
+ul {
+    list-style: none;
+    width: 90%;
+    max-width: 20rem;
+    margin: 2rem auto;
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.26);
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    height: 30rem;
+    background-color: #eeeeee;
+}
+
+li {
+    border-bottom: 1px solid #ccc;
+    text-align: center;
+    font-size: 1.5rem;
+    padding-bottom: 1rem;
+    margin: 1rem 0;
+}
+
+li:last-of-type, li:nth-of-type(6) {
+    border-bottom: none;
+}
+
+li a {
+    text-decoration: none;
+    color: #383838;
+}
+
+li a:hover,
+li a:active {
+    color: #7e0154;
+}
